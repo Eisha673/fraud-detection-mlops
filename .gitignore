@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.terraform/
+*.tfstate*
+venv/
+__pycache__/
+mlruns/
+mlflow.db
